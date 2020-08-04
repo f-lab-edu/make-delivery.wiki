@@ -15,10 +15,14 @@
  
 # Owners
 * Owners는 배달 서비스를 이용하기 위해 회원 가입을 해야합니다.
-* Owners는 회원가입을 위해 Id, password, phone, email, address를 필수로 입력해야합니다.
+* Owners는 회원가입을 위해 Id, password, phone, email, 가게정보를 필수로 입력해야합니다.
 * Owners는 고유한 Id 값을 갖기 위해 아이디 중복 확인 기능이 필요합니다.
 * Owners가 배달 서비스를 그만 이용하기 위해 회원 탈퇴기능이 필요합니다.
    
 * Owners가 상품 판매를 위해 가게 등록 기능이 필요합니다.
 * Owners가 상품 판매를 위해 메뉴 등록 기능이 필요합니다.
 * Owners가 상품 판매 추이를 보기 위해 가계 통계 기능이 필요합니다.
+   
+* Owners는 상품 판매를 위해 Stores를 등록해야 합니다.   
+# Stores
+* Stores가 상품 판매를 위해 각 메뉴 정보를 등록하는 기능이 필요합니다.
